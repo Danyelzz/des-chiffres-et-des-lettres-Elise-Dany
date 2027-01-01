@@ -2,7 +2,9 @@
 Des Chiffres et Des Lettres
 Project by Elise and Dany.
 This is a game in Python with two rounds: numbers and letters.
+
 How to start
+
 Download the list of words here: https://raw.githubusercontent.com/dwyl/english-words/master/words.txt
 Save it as words.txt in the same folder as ProjectEliseDany.py
 We decided to do direct a python file instead of a notebook because we would have to run all and it feels more natural to directly work in a python file and interact with the terminal when the program runs.
