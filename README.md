@@ -11,7 +11,7 @@ Save it as words.txt in the same folder as ProjectEliseDany.py
 
 In the terminal write this command : python3 ProjectEliseDany.py
 
-We decided to do direct a python file instead of a notebook because we would have to run all and it feels more natural to directly work in a python file and interact with the terminal when the program runs.
+We decided to do directly a python file instead of a notebook because we would have to run all and it feels more natural to directly work in a python file and interact with the terminal when the program runs.
 
 Numbers round
 
